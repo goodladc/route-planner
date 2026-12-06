@@ -149,7 +149,7 @@
     				color:#777;
     				font-size:12px;
     				margin-top:5px;">
-    				e.g. your home postcode<br>(if you do not enter a postcode, it will default to the Foodbank)
+    				e.g. your home postcode<br>(if you do not enter a postcode,<br>it will default to the Foodbank)
 			</p>
 
 			<p style="text-align:center; margin-top:30px; margin-bottom:10px; font-size:18px; font-weight:500;">Then click 'Optimise Route'</p>
@@ -196,6 +196,20 @@
 
 		<script>
 		// CHECK IF EXPIRY DATE HAS PASSED
+
+			if (d1 = "") {
+
+				const datePill = document.getElementById('expiryDate').outerHTML;
+
+    				document.getElementById("content").innerHTML =
+        				datePill +
+        				`
+        				<div style="text-align:center; margin-top:40px;">
+            					<p>There are no delivery requests.</p>            					
+            					<h1>Please try later...</h1>
+        				</div>
+    				`;
+			}
 
 			if (today > thisDel) {
 

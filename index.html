@@ -58,11 +58,11 @@
 		<script>
 
 			const d1 = CONFIG.d1;
-    		const d2 = CONFIG.d2;
-    		const d3 = CONFIG.d3;
-    		const d4 = CONFIG.d4;
-    		const d5 = CONFIG.d5;
-    		const thisDel = new Date(CONFIG.thisDel);
+    			const d2 = CONFIG.d2;
+    			const d3 = CONFIG.d3;
+    			const d4 = CONFIG.d4;
+    			const d5 = CONFIG.d5;
+    			const thisDel = new Date(CONFIG.thisDel);
 			const nextDel = new Date(CONFIG.nextDel);
 
 			const today = new Date();
@@ -195,9 +195,10 @@
 		</div>
 
 		<script>
-		// CHECK IF EXPIRY DATE HAS PASSED
 
-			if (d1 = "") {
+			// CHECK IF NO DELVIEREIES
+
+			if (d1 == "") {
 
 				const datePill = document.getElementById('expiryDate').outerHTML;
 
@@ -210,6 +211,8 @@
         				</div>
     				`;
 			}
+
+			// CHECK IF EXPIRY DATE PASSED
 
 			if (today > thisDel) {
 

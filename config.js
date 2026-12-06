@@ -4,6 +4,6 @@ var CONFIG = {
   d3: "",
   d4: "",
   d5: "",
-  thisDel: "2026-12-05",
-  nextDel: "2026-12-08"
+  thisDel: "2026-12-08",
+  nextDel: "2026-12-12"
 };

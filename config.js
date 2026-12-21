@@ -1,9 +1,9 @@
 var CONFIG = {
-  d1: "N14 5AF",
-  d2: "N3 3QG",
-  d3: "N11 1JN",
-  d4: "NW9 5PJ",
-  d5: "N20 0JP",
-  thisDel: "2026-12-19",
-  nextDel: "2026-12-22"
+  d1: "N12 0LL",
+  d2: "EN5 2RW",
+  d3: "",
+  d4: "",
+  d5: "",
+  thisDel: "2026-12-22",
+  nextDel: "2027-01-05"
 };
